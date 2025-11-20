@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loan Eligibility Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Loan Eligibility Result</h2>
+    <p><strong>Name:</strong> {{ name }}</p>
+    <h3>{{ result }}</h3>
+    <p><strong>Details:</strong> {{ reason }}</p>
+    <a href="/">🔙 Check Again</a>
+</div>
+</body>
+</html>
